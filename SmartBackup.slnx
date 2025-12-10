@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SmartBackup.vcxproj" Id="084c66d4-a6a3-4243-b7b2-93d67cbcb7c9" />
+</Solution>
